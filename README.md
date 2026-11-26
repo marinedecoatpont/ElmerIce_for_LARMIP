@@ -1,4 +1,4 @@
-# Elmer/Ice Participation in the LARMIP Experiments
+# Elmer/Ice Participation to LARMIP Experiments
 
 ---
 
@@ -22,10 +22,10 @@ The model description is available in the `Model_description` directory as a LaT
 
 Figures illustrating the model and the LARMIP experiments can be added to the `Figures` directory.
 
-### Figure 1
 
-![Figure 1](Figures/figure1.png)
+
+### Sea-level contribution for Elmer/Ice experiment to LARMIP
+
+![Figure 1](Figures/sle_contribution_ismip7_files_2015-2215.png)
 
 ### Figure 2
-
-![Figure 2](Figures/figure2.png)

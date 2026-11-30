@@ -14,9 +14,9 @@
 
 ## Model Description
 
-The model description is also available in the `Model_description` directory as a txt file, together with the related references.
+The model description is also available in the `ElmerIce_description` directory as a txt file, together with the related references.
 
-The IGE configuration of Elmer/Ice Gagliardini et al. 2013 uses version v26.1 of the finite element model. 
+The IGE configuration of Elmer/Ice [Gagliardini et al. 2013] uses version v26.1 of the finite element model. 
 The mesh resolution ranges from 1 km for both the grounding line and where velocities and thickness have strong curvature, 
 to 50 km in the center of the Antarctic ice sheet. 
 For stability reasons, the thickness of isolated icebergs (ice-covered area with less than 
@@ -61,14 +61,30 @@ with the melt anomalies applied following the LARMIP-2 protocol.
 
 ---
 
+## Experiment
+| Experiment | Added melt | Basin |
+|------------|-------------|-------------|
+| P001 | Constant basal melt of 8 m/yr | Filchner-Ronne  |
+| P002 | Constant basal melt of 8 m/yr | East Antarctica  |
+| P003 | Constant basal melt of 8 m/yr| Ross |
+| P004 | Constant basal melt of 8 m/yr |Amundsen |
+| P005 | Constant basal melt of 8 m/yr  |Peninsula |
+| P006 | Ramp basal melt: melt increases linearly up to 8 m/yr over 110 years, then stays constant |Filchner-Ronne |
+| P007 | Ramp basal melt | East Antarctica|
+| P008 | Ramp basal melt  |Ross|
+| P009 | Ramp basal melt | Amundsen|
+| P010 | Ramp basal melt | Peninsula |
+| P011 | no additional basal melt | Control run (CTRL) |
+
+---
+
 ## Overview
 
 Figures illustrating Elmer/Ice contribution to LARMIP experiments are also in the `Figures` directory.
-
-
 
 ### Sea-level contribution for Elmer/Ice experiment to LARMIP
 
 ![Figure 1](Figures/sle_contribution_ismip7_files_2015-2215.png)
 
-### Figure 2
+### Rate of se-level contribution for Elmer/Ice experiment to LARMIP
+![Figure 2](Figures/sle_rate_ismip7_files_2015-2215)

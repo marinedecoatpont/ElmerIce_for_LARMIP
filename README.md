@@ -87,4 +87,4 @@ Figures illustrating Elmer/Ice contribution to LARMIP experiments are also in th
 ![Figure 1](Figures/sle_contribution_ismip7_files_2015-2215.png)
 
 ### Rate of se-level contribution for Elmer/Ice experiment to LARMIP
-![Figure 2](Figures/sle_rate_ismip7_files_2015-2215)
+![Figure 2](Figures/sle_rate_ismip7_files_2015-2215.png)

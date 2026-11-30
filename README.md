@@ -74,7 +74,7 @@ with the melt anomalies applied following the LARMIP-2 protocol.
 | P008 | Ramp basal melt  |Ross|
 | P009 | Ramp basal melt | Amundsen|
 | P010 | Ramp basal melt | Peninsula |
-| P011 | no additional basal melt | Control run (CTRL) |
+| P011 | no additional basal melt | Control run |
 
 ---
 
@@ -86,5 +86,5 @@ Figures illustrating Elmer/Ice contribution to LARMIP experiments are also in th
 
 ![Figure 1](Figures/sle_contribution_ismip7_files_2015-2215.png)
 
-### Rate of se-level contribution for Elmer/Ice experiment to LARMIP
+### Rate of sea-level contribution for Elmer/Ice experiment to LARMIP
 ![Figure 2](Figures/sle_rate_ismip7_files_2015-2215.png)
